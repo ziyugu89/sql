@@ -1,0 +1,21 @@
+ -- 基本插入与查询
+insert 1 alice alice@example.com
+insert 2 bob bob@example.com
+select
+
+-- 主键重复
+insert 1 dup dup@example.com
+
+-- 按 id 查询
+select where id = 1
+select where id = 3
+
+-- 删除并验证
+delete where id = 1
+select where id = 1
+select
+
+-- 帮助与退出
+.help
+.exit
+

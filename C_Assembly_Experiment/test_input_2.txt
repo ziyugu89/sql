@@ -1,0 +1,9 @@
+insert 1 user1 person1@example.com
+insert 1 user1_dup person1_dup@example.com
+select where id = 1
+select where id = 2
+delete where id = 1
+select where id = 1
+select
+.help
+.exit
